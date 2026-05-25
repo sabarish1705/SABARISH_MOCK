@@ -1,0 +1,680 @@
+<aetgt:getResponse xmlns:aetgt="http://schemas.active-endpoints.com/appmodules/repository/2010/10/avrepository.xsd"
+                   xmlns:types1="http://schemas.active-endpoints.com/appmodules/repository/2010/10/avrepository.xsd">
+   <types1:Item>
+      <types1:EntryId>9dypKwKBqRi92qB-gt-8197946-2026-05-25T13:00:57.975Z::tf.xml</types1:EntryId>
+      <types1:Name>tf_Elearning_Main</types1:Name>
+      <types1:MimeType>application/xml+taskflow</types1:MimeType>
+      <types1:Description/>
+      <types1:AppliesTo/>
+      <types1:Tags/>
+      <types1:VersionLabel>1.0</types1:VersionLabel>
+      <types1:State>CURRENT</types1:State>
+      <types1:ProcessGroup/>
+      <types1:CreatedBy>ad2249@krce.ac.in</types1:CreatedBy>
+      <types1:CreationDate>2026-05-25T13:00:58Z</types1:CreationDate>
+      <types1:ModifiedBy>ad2249@krce.ac.in</types1:ModifiedBy>
+      <types1:ModificationDate>2026-05-25T14:34:37Z</types1:ModificationDate>
+      <types1:PublicationStatus>out-of-date</types1:PublicationStatus>
+      <types1:PublishedBy>ad2249@krce.ac.in</types1:PublishedBy>
+      <types1:PublicationDate>2026-05-25T14:15:31Z</types1:PublicationDate>
+      <types1:PublishedContributionId>project:/tf.tf_Elearning_Main/tf_Elearning_Main.tf.xml</types1:PublishedContributionId>
+      <types1:Entry>
+         <taskflow xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd"
+                   xmlns:tfm="http://schemas.active-endpoints.com/appmodules/screenflow/2021/04/taskflowModel.xsd"
+                   xmlns:list="urn:activevos:spi:list:functions"
+                   GUID="7YtLvDB07SeizItD3owPu7"
+                   displayName="tf_Elearning_Main"
+                   name="tf_Elearning_Main"
+                   overrideAPIName="false">
+            <parameterSet xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2021/04/taskflowModel.xsd"/>
+            <appliesTo/>
+            <description/>
+            <tags/>
+            <generator>Informatica Process Designer 11</generator>
+            <tempFields>
+               <field description="" name="load_learner" type="reference">
+                  <options>
+                     <option name="failOnNotRun">false</option>
+                     <option name="failOnFault">false</option>
+                     <option name="referenceTo">$po:mt-Load-Learner-2ghrEwyArY5ddiDcGjJMYa</option>
+                  </options>
+               </field>
+               <field description="" name="load_course" type="reference">
+                  <options>
+                     <option name="failOnNotRun">false</option>
+                     <option name="failOnFault">false</option>
+                     <option name="referenceTo">$po:mt-Load-Course-6onZUImgTlfiAVReNiG4QP</option>
+                  </options>
+               </field>
+               <field description="" name="load_activity" type="reference">
+                  <options>
+                     <option name="failOnNotRun">false</option>
+                     <option name="failOnFault">false</option>
+                     <option name="referenceTo">$po:mt-Load-Activity-770D9HuzpIMfBOJwYjBomc</option>
+                  </options>
+               </field>
+               <field description="" name="generate_alart" type="reference">
+                  <options>
+                     <option name="failOnNotRun">false</option>
+                     <option name="failOnFault">false</option>
+                     <option name="referenceTo">$po:mt-Generate-Alerts-72SezDauQURfYIvmTc1wIa</option>
+                  </options>
+               </field>
+               <field description="" name="cource_ana" type="reference">
+                  <options>
+                     <option name="failOnNotRun">false</option>
+                     <option name="failOnFault">false</option>
+                     <option name="referenceTo">$po:mt-Course-Analytics-3EdrQrvgL8SklT1LO63NyK</option>
+                  </options>
+               </field>
+               <field description="" name="top_learner" type="reference">
+                  <options>
+                     <option name="failOnNotRun">false</option>
+                     <option name="failOnFault">false</option>
+                     <option name="referenceTo">$po:mt-Top-Learners-8SVrhe5nUo3fh3eNe5oZy4</option>
+                  </options>
+               </field>
+               <field description="" name="load_certificate" type="reference">
+                  <options>
+                     <option name="failOnNotRun">false</option>
+                     <option name="failOnFault">false</option>
+                     <option name="referenceTo">$po:mt-load-certificate-atYC9j9HfEUjkI0QyrfkCe</option>
+                  </options>
+               </field>
+            </tempFields>
+            <notes/>
+            <deployment skipIfRunning="false" suspendOnFault="false" tracingLevel="verbose">
+               <rest/>
+            </deployment>
+            <extData>
+               <nvpair name="treatEmptyStringAsNotNull">false</nvpair>
+               <nvpair name="treatEmptyObjectListAsArray">false</nvpair>
+            </extData>
+            <flow id="a">
+               <start id="b">
+                  <link id="mpl7sgm2" targetId="mpl7sgmp"/>
+               </start>
+               <eventContainer id="mpl7sgmp">
+                  <service id="mpl7sgm1">
+                     <title>load_learner</title>
+                     <serviceName>ICSExecuteDataTask</serviceName>
+                     <serviceGUID/>
+                     <serviceInput>
+                        <parameter name="Wait for Task to Complete" source="constant" updatable="true">true</parameter>
+                        <parameter name="Max Wait" source="constant" updatable="true">604800</parameter>
+                        <parameter name="Task Name" source="constant" updatable="true">mt_Load_Learner</parameter>
+                        <parameter name="GUID" source="constant" updatable="true">2ghrEwyArY5ddiDcGjJMYa</parameter>
+                        <parameter name="Task Type" source="constant" updatable="true">MCT</parameter>
+                        <parameter name="Has Inout Parameters" source="constant" updatable="true">false</parameter>
+                        <parameter name="taskField" source="nested">
+                           <operation source="field" to="mt-Load-Learner-2ghrEwyArY5ddiDcGjJMYa">temp.load_learner</operation>
+                        </parameter>
+                     </serviceInput>
+                     <serviceOutput>
+                        <operation source="field" to="temp.load_learner/output/Object_Name">Object Name</operation>
+                        <operation source="field" to="temp.load_learner/output/Run_Id">Run Id</operation>
+                        <operation source="field" to="temp.load_learner/output/Log_Id">Log Id</operation>
+                        <operation source="field" to="temp.load_learner/output/Task_Id">Task Id</operation>
+                        <operation source="field" to="temp.load_learner/output/Task_Status">Task Status</operation>
+                        <operation source="field" to="temp.load_learner/output/Success_Source_Rows">Success Source Rows</operation>
+                        <operation source="field" to="temp.load_learner/output/Failed_Source_Rows">Failed Source Rows</operation>
+                        <operation source="field" to="temp.load_learner/output/Success_Target_Rows">Success Target Rows</operation>
+                        <operation source="field" to="temp.load_learner/output/Failed_Target_Rows">Failed Target Rows</operation>
+                        <operation source="field" to="temp.load_learner/output/Start_Time">Start Time</operation>
+                        <operation source="field" to="temp.load_learner/output/End_Time">End Time</operation>
+                        <operation source="field" to="temp.load_learner/output/Error_Message">Error Message</operation>
+                        <operation source="field" to="temp.load_learner/output/TotalTransErrors">Total Transformation Errors</operation>
+                        <operation source="field" to="temp.load_learner/output/FirstErrorCode">First Error Code</operation>
+                     </serviceOutput>
+                  </service>
+                  <link id="mpl7sgob" targetId="mpl7sgoy"/>
+                  <events>
+                     <catch faultField="temp.load_learner/fault"
+                            id="mpl7sgmn"
+                            interrupting="true"
+                            name="error">
+                        <suspend/>
+                     </catch>
+                     <catch faultField="temp.load_learner/fault"
+                            id="mpl7sgmo"
+                            interrupting="true"
+                            name="warning"/>
+                  </events>
+               </eventContainer>
+               <eventContainer id="mpl7sgoy">
+                  <service id="mpl7sgoa">
+                     <title>load_course</title>
+                     <serviceName>ICSExecuteDataTask</serviceName>
+                     <serviceGUID/>
+                     <serviceInput>
+                        <parameter name="Wait for Task to Complete" source="constant" updatable="true">true</parameter>
+                        <parameter name="Max Wait" source="constant" updatable="true">604800</parameter>
+                        <parameter name="Task Name" source="constant" updatable="true">mt_Load_Course</parameter>
+                        <parameter name="GUID" source="constant" updatable="true">6onZUImgTlfiAVReNiG4QP</parameter>
+                        <parameter name="Task Type" source="constant" updatable="true">MCT</parameter>
+                        <parameter name="Has Inout Parameters" source="constant" updatable="true">false</parameter>
+                        <parameter name="taskField" source="nested">
+                           <operation source="field" to="mt-Load-Course-6onZUImgTlfiAVReNiG4QP">temp.load_course</operation>
+                        </parameter>
+                     </serviceInput>
+                     <serviceOutput>
+                        <operation source="field" to="temp.load_course/output/Object_Name">Object Name</operation>
+                        <operation source="field" to="temp.load_course/output/Run_Id">Run Id</operation>
+                        <operation source="field" to="temp.load_course/output/Log_Id">Log Id</operation>
+                        <operation source="field" to="temp.load_course/output/Task_Id">Task Id</operation>
+                        <operation source="field" to="temp.load_course/output/Task_Status">Task Status</operation>
+                        <operation source="field" to="temp.load_course/output/Success_Source_Rows">Success Source Rows</operation>
+                        <operation source="field" to="temp.load_course/output/Failed_Source_Rows">Failed Source Rows</operation>
+                        <operation source="field" to="temp.load_course/output/Success_Target_Rows">Success Target Rows</operation>
+                        <operation source="field" to="temp.load_course/output/Failed_Target_Rows">Failed Target Rows</operation>
+                        <operation source="field" to="temp.load_course/output/Start_Time">Start Time</operation>
+                        <operation source="field" to="temp.load_course/output/End_Time">End Time</operation>
+                        <operation source="field" to="temp.load_course/output/Error_Message">Error Message</operation>
+                        <operation source="field" to="temp.load_course/output/TotalTransErrors">Total Transformation Errors</operation>
+                        <operation source="field" to="temp.load_course/output/FirstErrorCode">First Error Code</operation>
+                     </serviceOutput>
+                  </service>
+                  <link id="mpl7sgq2" targetId="mpl7sgqp"/>
+                  <events>
+                     <catch faultField="temp.load_course/fault"
+                            id="mpl7sgow"
+                            interrupting="true"
+                            name="error">
+                        <suspend/>
+                     </catch>
+                     <catch faultField="temp.load_course/fault"
+                            id="mpl7sgox"
+                            interrupting="true"
+                            name="warning"/>
+                  </events>
+               </eventContainer>
+               <eventContainer id="mpl7sgqp">
+                  <service id="mpl7sgq1">
+                     <title>load_activity</title>
+                     <serviceName>ICSExecuteDataTask</serviceName>
+                     <serviceGUID/>
+                     <serviceInput>
+                        <parameter name="Wait for Task to Complete" source="constant" updatable="true">true</parameter>
+                        <parameter name="Max Wait" source="constant" updatable="true">604800</parameter>
+                        <parameter name="Task Name" source="constant" updatable="true">mt_Load_Activity</parameter>
+                        <parameter name="GUID" source="constant" updatable="true">770D9HuzpIMfBOJwYjBomc</parameter>
+                        <parameter name="Task Type" source="constant" updatable="true">MCT</parameter>
+                        <parameter name="Has Inout Parameters" source="constant" updatable="true">false</parameter>
+                        <parameter name="taskField" source="nested">
+                           <operation source="field" to="mt-Load-Activity-770D9HuzpIMfBOJwYjBomc">temp.load_activity</operation>
+                        </parameter>
+                     </serviceInput>
+                     <serviceOutput>
+                        <operation source="field" to="temp.load_activity/output/Object_Name">Object Name</operation>
+                        <operation source="field" to="temp.load_activity/output/Run_Id">Run Id</operation>
+                        <operation source="field" to="temp.load_activity/output/Log_Id">Log Id</operation>
+                        <operation source="field" to="temp.load_activity/output/Task_Id">Task Id</operation>
+                        <operation source="field" to="temp.load_activity/output/Task_Status">Task Status</operation>
+                        <operation source="field" to="temp.load_activity/output/Success_Source_Rows">Success Source Rows</operation>
+                        <operation source="field" to="temp.load_activity/output/Failed_Source_Rows">Failed Source Rows</operation>
+                        <operation source="field" to="temp.load_activity/output/Success_Target_Rows">Success Target Rows</operation>
+                        <operation source="field" to="temp.load_activity/output/Failed_Target_Rows">Failed Target Rows</operation>
+                        <operation source="field" to="temp.load_activity/output/Start_Time">Start Time</operation>
+                        <operation source="field" to="temp.load_activity/output/End_Time">End Time</operation>
+                        <operation source="field" to="temp.load_activity/output/Error_Message">Error Message</operation>
+                        <operation source="field" to="temp.load_activity/output/TotalTransErrors">Total Transformation Errors</operation>
+                        <operation source="field" to="temp.load_activity/output/FirstErrorCode">First Error Code</operation>
+                     </serviceOutput>
+                  </service>
+                  <link id="mpl7sgy8" targetId="mpl7sgy7"/>
+                  <events>
+                     <catch faultField="temp.load_activity/fault"
+                            id="mpl7sgqn"
+                            interrupting="true"
+                            name="error">
+                        <suspend/>
+                     </catch>
+                     <catch faultField="temp.load_activity/fault"
+                            id="mpl7sgqo"
+                            interrupting="true"
+                            name="warning"/>
+                  </events>
+               </eventContainer>
+               <eventContainer id="mpla56kx">
+                  <service id="mpla56k7">
+                     <title>load_certificate</title>
+                     <serviceName>ICSExecuteDataTask</serviceName>
+                     <serviceGUID/>
+                     <serviceInput>
+                        <parameter name="Wait for Task to Complete" source="constant" updatable="true">true</parameter>
+                        <parameter name="Max Wait" source="constant" updatable="true">604800</parameter>
+                        <parameter name="Task Name" source="constant" updatable="true">mt_load_certificate</parameter>
+                        <parameter name="GUID" source="constant" updatable="true">atYC9j9HfEUjkI0QyrfkCe</parameter>
+                        <parameter name="Task Type" source="constant" updatable="true">MCT</parameter>
+                        <parameter name="Has Inout Parameters" source="constant" updatable="true">false</parameter>
+                        <parameter name="taskField" source="nested">
+                           <operation source="field" to="mt-load-certificate-atYC9j9HfEUjkI0QyrfkCe">temp.load_certificate</operation>
+                        </parameter>
+                     </serviceInput>
+                     <serviceOutput>
+                        <operation source="field" to="temp.load_certificate/output/Object_Name">Object Name</operation>
+                        <operation source="field" to="temp.load_certificate/output/Run_Id">Run Id</operation>
+                        <operation source="field" to="temp.load_certificate/output/Log_Id">Log Id</operation>
+                        <operation source="field" to="temp.load_certificate/output/Task_Id">Task Id</operation>
+                        <operation source="field" to="temp.load_certificate/output/Task_Status">Task Status</operation>
+                        <operation source="field" to="temp.load_certificate/output/Success_Source_Rows">Success Source Rows</operation>
+                        <operation source="field" to="temp.load_certificate/output/Failed_Source_Rows">Failed Source Rows</operation>
+                        <operation source="field" to="temp.load_certificate/output/Success_Target_Rows">Success Target Rows</operation>
+                        <operation source="field" to="temp.load_certificate/output/Failed_Target_Rows">Failed Target Rows</operation>
+                        <operation source="field" to="temp.load_certificate/output/Start_Time">Start Time</operation>
+                        <operation source="field" to="temp.load_certificate/output/End_Time">End Time</operation>
+                        <operation source="field" to="temp.load_certificate/output/Error_Message">Error Message</operation>
+                        <operation source="field" to="temp.load_certificate/output/TotalTransErrors">Total Transformation Errors</operation>
+                        <operation source="field" to="temp.load_certificate/output/FirstErrorCode">First Error Code</operation>
+                     </serviceOutput>
+                  </service>
+                  <link id="mpla56k9" targetId="mpl7sgsg"/>
+                  <events>
+                     <catch faultField="temp.load_certificate/fault"
+                            id="mpla56kv"
+                            interrupting="true"
+                            name="error">
+                        <suspend/>
+                     </catch>
+                     <catch faultField="temp.load_certificate/fault"
+                            id="mpla56kw"
+                            interrupting="true"
+                            name="warning"/>
+                  </events>
+               </eventContainer>
+               <eventContainer id="mpl7sgsg">
+                  <service id="mpl7sgrs">
+                     <title>generate_alart</title>
+                     <serviceName>ICSExecuteDataTask</serviceName>
+                     <serviceGUID/>
+                     <serviceInput>
+                        <parameter name="Wait for Task to Complete" source="constant" updatable="true">true</parameter>
+                        <parameter name="Max Wait" source="constant" updatable="true">604800</parameter>
+                        <parameter name="Task Name" source="constant" updatable="true">mt_Generate_Alerts</parameter>
+                        <parameter name="GUID" source="constant" updatable="true">72SezDauQURfYIvmTc1wIa</parameter>
+                        <parameter name="Task Type" source="constant" updatable="true">MCT</parameter>
+                        <parameter name="Has Inout Parameters" source="constant" updatable="true">false</parameter>
+                        <parameter name="taskField" source="nested">
+                           <operation source="field" to="mt-Generate-Alerts-72SezDauQURfYIvmTc1wIa">temp.generate_alart</operation>
+                        </parameter>
+                     </serviceInput>
+                     <serviceOutput>
+                        <operation source="field" to="temp.generate_alart/output/Object_Name">Object Name</operation>
+                        <operation source="field" to="temp.generate_alart/output/Run_Id">Run Id</operation>
+                        <operation source="field" to="temp.generate_alart/output/Log_Id">Log Id</operation>
+                        <operation source="field" to="temp.generate_alart/output/Task_Id">Task Id</operation>
+                        <operation source="field" to="temp.generate_alart/output/Task_Status">Task Status</operation>
+                        <operation source="field" to="temp.generate_alart/output/Success_Source_Rows">Success Source Rows</operation>
+                        <operation source="field" to="temp.generate_alart/output/Failed_Source_Rows">Failed Source Rows</operation>
+                        <operation source="field" to="temp.generate_alart/output/Success_Target_Rows">Success Target Rows</operation>
+                        <operation source="field" to="temp.generate_alart/output/Failed_Target_Rows">Failed Target Rows</operation>
+                        <operation source="field" to="temp.generate_alart/output/Start_Time">Start Time</operation>
+                        <operation source="field" to="temp.generate_alart/output/End_Time">End Time</operation>
+                        <operation source="field" to="temp.generate_alart/output/Error_Message">Error Message</operation>
+                        <operation source="field" to="temp.generate_alart/output/TotalTransErrors">Total Transformation Errors</operation>
+                        <operation source="field" to="temp.generate_alart/output/FirstErrorCode">First Error Code</operation>
+                     </serviceOutput>
+                  </service>
+                  <link id="mpl7sgtk" targetId="mpl7sgu7"/>
+                  <events>
+                     <catch faultField="temp.generate_alart/fault"
+                            id="mpl7sgse"
+                            interrupting="true"
+                            name="error">
+                        <suspend/>
+                     </catch>
+                     <catch faultField="temp.generate_alart/fault"
+                            id="mpl7sgsf"
+                            interrupting="true"
+                            name="warning"/>
+                  </events>
+               </eventContainer>
+               <eventContainer id="mpl7sgu7">
+                  <service id="mpl7sgtj">
+                     <title>cource_ana</title>
+                     <serviceName>ICSExecuteDataTask</serviceName>
+                     <serviceGUID/>
+                     <serviceInput>
+                        <parameter name="Wait for Task to Complete" source="constant" updatable="true">true</parameter>
+                        <parameter name="Max Wait" source="constant" updatable="true">604800</parameter>
+                        <parameter name="Task Name" source="constant" updatable="true">mt_Course_Analytics</parameter>
+                        <parameter name="GUID" source="constant" updatable="true">3EdrQrvgL8SklT1LO63NyK</parameter>
+                        <parameter name="Task Type" source="constant" updatable="true">MCT</parameter>
+                        <parameter name="Has Inout Parameters" source="constant" updatable="true">false</parameter>
+                        <parameter name="taskField" source="nested">
+                           <operation source="field" to="mt-Course-Analytics-3EdrQrvgL8SklT1LO63NyK">temp.cource_ana</operation>
+                        </parameter>
+                     </serviceInput>
+                     <serviceOutput>
+                        <operation source="field" to="temp.cource_ana/output/Object_Name">Object Name</operation>
+                        <operation source="field" to="temp.cource_ana/output/Run_Id">Run Id</operation>
+                        <operation source="field" to="temp.cource_ana/output/Log_Id">Log Id</operation>
+                        <operation source="field" to="temp.cource_ana/output/Task_Id">Task Id</operation>
+                        <operation source="field" to="temp.cource_ana/output/Task_Status">Task Status</operation>
+                        <operation source="field" to="temp.cource_ana/output/Success_Source_Rows">Success Source Rows</operation>
+                        <operation source="field" to="temp.cource_ana/output/Failed_Source_Rows">Failed Source Rows</operation>
+                        <operation source="field" to="temp.cource_ana/output/Success_Target_Rows">Success Target Rows</operation>
+                        <operation source="field" to="temp.cource_ana/output/Failed_Target_Rows">Failed Target Rows</operation>
+                        <operation source="field" to="temp.cource_ana/output/Start_Time">Start Time</operation>
+                        <operation source="field" to="temp.cource_ana/output/End_Time">End Time</operation>
+                        <operation source="field" to="temp.cource_ana/output/Error_Message">Error Message</operation>
+                        <operation source="field" to="temp.cource_ana/output/TotalTransErrors">Total Transformation Errors</operation>
+                        <operation source="field" to="temp.cource_ana/output/FirstErrorCode">First Error Code</operation>
+                     </serviceOutput>
+                  </service>
+                  <link id="mpl7sgvb" targetId="mpl7sgvy"/>
+                  <events>
+                     <catch faultField="temp.cource_ana/fault"
+                            id="mpl7sgu5"
+                            interrupting="true"
+                            name="error">
+                        <suspend/>
+                     </catch>
+                     <catch faultField="temp.cource_ana/fault"
+                            id="mpl7sgu6"
+                            interrupting="true"
+                            name="warning"/>
+                  </events>
+               </eventContainer>
+               <eventContainer id="mpl7sgvy">
+                  <service id="mpl7sgva">
+                     <title>top_learner</title>
+                     <serviceName>ICSExecuteDataTask</serviceName>
+                     <serviceGUID/>
+                     <serviceInput>
+                        <parameter name="Wait for Task to Complete" source="constant" updatable="true">true</parameter>
+                        <parameter name="Max Wait" source="constant" updatable="true">604800</parameter>
+                        <parameter name="Task Name" source="constant" updatable="true">mt_Top_Learners</parameter>
+                        <parameter name="GUID" source="constant" updatable="true">8SVrhe5nUo3fh3eNe5oZy4</parameter>
+                        <parameter name="Task Type" source="constant" updatable="true">MCT</parameter>
+                        <parameter name="Has Inout Parameters" source="constant" updatable="true">false</parameter>
+                        <parameter name="taskField" source="nested">
+                           <operation source="field" to="mt-Top-Learners-8SVrhe5nUo3fh3eNe5oZy4">temp.top_learner</operation>
+                        </parameter>
+                     </serviceInput>
+                     <serviceOutput>
+                        <operation source="field" to="temp.top_learner/output/Object_Name">Object Name</operation>
+                        <operation source="field" to="temp.top_learner/output/Run_Id">Run Id</operation>
+                        <operation source="field" to="temp.top_learner/output/Log_Id">Log Id</operation>
+                        <operation source="field" to="temp.top_learner/output/Task_Id">Task Id</operation>
+                        <operation source="field" to="temp.top_learner/output/Task_Status">Task Status</operation>
+                        <operation source="field" to="temp.top_learner/output/Success_Source_Rows">Success Source Rows</operation>
+                        <operation source="field" to="temp.top_learner/output/Failed_Source_Rows">Failed Source Rows</operation>
+                        <operation source="field" to="temp.top_learner/output/Success_Target_Rows">Success Target Rows</operation>
+                        <operation source="field" to="temp.top_learner/output/Failed_Target_Rows">Failed Target Rows</operation>
+                        <operation source="field" to="temp.top_learner/output/Start_Time">Start Time</operation>
+                        <operation source="field" to="temp.top_learner/output/End_Time">End Time</operation>
+                        <operation source="field" to="temp.top_learner/output/Error_Message">Error Message</operation>
+                        <operation source="field" to="temp.top_learner/output/TotalTransErrors">Total Transformation Errors</operation>
+                        <operation source="field" to="temp.top_learner/output/FirstErrorCode">First Error Code</operation>
+                     </serviceOutput>
+                  </service>
+                  <link id="mpl7sgvc" targetId="c"/>
+                  <events>
+                     <catch faultField="temp.top_learner/fault"
+                            id="mpl7sgvw"
+                            interrupting="true"
+                            name="error">
+                        <suspend/>
+                     </catch>
+                     <catch faultField="temp.top_learner/fault"
+                            id="mpl7sgvx"
+                            interrupting="true"
+                            name="warning"/>
+                  </events>
+               </eventContainer>
+               <container id="mpl7sgy7" type="exclusive">
+                  <title>Decision 1</title>
+                  <flow id="mpl7sgyb">
+                     <link id="mpl7sgyc" targetId="mpl7sgy7" type="containerLink"/>
+                  </flow>
+                  <flow id="mpl7sgye">
+                     <eventContainer id="mpla56o5">
+                        <service id="mpla56no">
+                           <title>Notification Task 1</title>
+                           <serviceName>emailNotificationService</serviceName>
+                           <serviceGUID/>
+                           <serviceInput>
+                              <parameter name="Email To" source="constant">ad2249@krce.ac.in</parameter>
+                              <parameter name="Email Cc" source="constant"/>
+                              <parameter name="Email Bcc" source="constant"/>
+                              <parameter name="Email Subject" source="constant"/>
+                              <parameter name="Email Content Type" source="constant">text</parameter>
+                              <parameter name="Email Body" source="constant"> &lt;p&gt;ETL Workflow Failed&lt;/p&gt; </parameter>
+                           </serviceInput>
+                           <serviceOutput/>
+                        </service>
+                        <events>
+                           <catch faultField="temp.dummyTF5895/fault"
+                                  id="mpla56mo"
+                                  interrupting="true"
+                                  name="warning"/>
+                        </events>
+                     </eventContainer>
+                     <link id="mpl7sgyf" targetId="mpl7sgy7" type="containerLink"/>
+                  </flow>
+                  <link id="mpl7sgya" targetId="mpl7sgyb" type="containerLink">
+                     <condition source="formula">
+                        <function name="contains">
+                           <arg name="left" source="formula">{$temp.load_activity.status = 'FAILED'}</arg>
+                           <arg name="right">Mapping succeeded</arg>
+                        </function>
+                     </condition>
+                  </link>
+                  <link id="mpla56k8" targetId="mpla56kx"/>
+                  <link id="mpl7sgyd" targetId="mpl7sgye" type="containerLink"/>
+               </container>
+               <end id="c"/>
+            </flow>
+            <dependencies>
+               <processObject xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2011/06/avosHostEnvironment.xsd"
+                              displayName="mt-Load-Learner-2ghrEwyArY5ddiDcGjJMYa"
+                              isByCopy="true"
+                              name="mt-Load-Learner-2ghrEwyArY5ddiDcGjJMYa">
+                  <description/>
+                  <tags/>
+                  <detail>
+                     <field label="TaskProperties Parameters"
+                            name="taskProperties"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Output Parameters"
+                            name="output"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Fault"
+                            name="fault"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Max Wait (Seconds)"
+                            name="Max_Wait"
+                            nullable="true"
+                            required="false"
+                            type="int"/>
+                  </detail>
+               </processObject>
+               <processObject xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2011/06/avosHostEnvironment.xsd"
+                              displayName="mt-Load-Course-6onZUImgTlfiAVReNiG4QP"
+                              isByCopy="true"
+                              name="mt-Load-Course-6onZUImgTlfiAVReNiG4QP">
+                  <description/>
+                  <tags/>
+                  <detail>
+                     <field label="TaskProperties Parameters"
+                            name="taskProperties"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Output Parameters"
+                            name="output"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Fault"
+                            name="fault"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Max Wait (Seconds)"
+                            name="Max_Wait"
+                            nullable="true"
+                            required="false"
+                            type="int"/>
+                  </detail>
+               </processObject>
+               <processObject xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2011/06/avosHostEnvironment.xsd"
+                              displayName="mt-Load-Activity-770D9HuzpIMfBOJwYjBomc"
+                              isByCopy="true"
+                              name="mt-Load-Activity-770D9HuzpIMfBOJwYjBomc">
+                  <description/>
+                  <tags/>
+                  <detail>
+                     <field label="TaskProperties Parameters"
+                            name="taskProperties"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Output Parameters"
+                            name="output"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Fault"
+                            name="fault"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Max Wait (Seconds)"
+                            name="Max_Wait"
+                            nullable="true"
+                            required="false"
+                            type="int"/>
+                  </detail>
+               </processObject>
+               <processObject xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2011/06/avosHostEnvironment.xsd"
+                              displayName="mt-Generate-Alerts-72SezDauQURfYIvmTc1wIa"
+                              isByCopy="true"
+                              name="mt-Generate-Alerts-72SezDauQURfYIvmTc1wIa">
+                  <description/>
+                  <tags/>
+                  <detail>
+                     <field label="TaskProperties Parameters"
+                            name="taskProperties"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Output Parameters"
+                            name="output"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Fault"
+                            name="fault"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Max Wait (Seconds)"
+                            name="Max_Wait"
+                            nullable="true"
+                            required="false"
+                            type="int"/>
+                  </detail>
+               </processObject>
+               <processObject xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2011/06/avosHostEnvironment.xsd"
+                              displayName="mt-Course-Analytics-3EdrQrvgL8SklT1LO63NyK"
+                              isByCopy="true"
+                              name="mt-Course-Analytics-3EdrQrvgL8SklT1LO63NyK">
+                  <description/>
+                  <tags/>
+                  <detail>
+                     <field label="TaskProperties Parameters"
+                            name="taskProperties"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Output Parameters"
+                            name="output"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Fault"
+                            name="fault"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Max Wait (Seconds)"
+                            name="Max_Wait"
+                            nullable="true"
+                            required="false"
+                            type="int"/>
+                  </detail>
+               </processObject>
+               <processObject xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2011/06/avosHostEnvironment.xsd"
+                              displayName="mt-Top-Learners-8SVrhe5nUo3fh3eNe5oZy4"
+                              isByCopy="true"
+                              name="mt-Top-Learners-8SVrhe5nUo3fh3eNe5oZy4">
+                  <description/>
+                  <tags/>
+                  <detail>
+                     <field label="TaskProperties Parameters"
+                            name="taskProperties"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Output Parameters"
+                            name="output"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Fault"
+                            name="fault"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Max Wait (Seconds)"
+                            name="Max_Wait"
+                            nullable="true"
+                            required="false"
+                            type="int"/>
+                  </detail>
+               </processObject>
+               <processObject xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2011/06/avosHostEnvironment.xsd"
+                              displayName="mt-load-certificate-atYC9j9HfEUjkI0QyrfkCe"
+                              isByCopy="true"
+                              name="mt-load-certificate-atYC9j9HfEUjkI0QyrfkCe">
+                  <description/>
+                  <tags/>
+                  <detail>
+                     <field label="TaskProperties Parameters"
+                            name="taskProperties"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Output Parameters"
+                            name="output"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Fault"
+                            name="fault"
+                            nullable="true"
+                            required="false"
+                            type="reference"/>
+                     <field label="Max Wait (Seconds)"
+                            name="Max_Wait"
+                            nullable="true"
+                            required="false"
+                            type="int"/>
+                  </detail>
+               </processObject>
+            </dependencies>
+         </taskflow>
+      </types1:Entry>
+      <types1:GUID>7YtLvDB07SeizItD3owPu7</types1:GUID>
+      <types1:DisplayName>tf_Elearning_Main</types1:DisplayName>
+   </types1:Item>
+   <types1:CurrentServerDateTime>2026-05-25T17:54:00.33Z</types1:CurrentServerDateTime>
+</aetgt:getResponse>

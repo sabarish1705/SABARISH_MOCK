@@ -1,0 +1,401 @@
+alert_id,learner_id,alert_reason,alert_severity,alert_status
+ALT0001,L0350,Inactive User,Medium,Open
+ALT0002,L0289,Assignment Missing,Medium,In Progress
+ALT0003,L0356,Inactive User,Low,Open
+ALT0004,L0353,Assignment Missing,Medium,In Progress
+ALT0005,L0360,Inactive User,Low,Closed
+ALT0006,L0184,Inactive User,High,Closed
+ALT0007,L0034,Inactive User,Low,Closed
+ALT0008,L0199,Low Attendance,Medium,In Progress
+ALT0009,L0313,Low Attendance,Medium,Closed
+ALT0010,L0349,Inactive User,High,In Progress
+ALT0011,L0155,Low Attendance,High,Closed
+ALT0012,L0296,Low Score,Medium,In Progress
+ALT0013,L0157,Inactive User,High,Open
+ALT0014,L0231,Low Attendance,Low,In Progress
+ALT0015,L0099,Low Attendance,Medium,Open
+ALT0016,L0145,Assignment Missing,Low,In Progress
+ALT0017,L0275,Assignment Missing,Medium,Open
+ALT0018,L0267,Low Attendance,Low,In Progress
+ALT0019,L0201,Low Score,Low,Closed
+ALT0020,L0320,Low Score,Medium,In Progress
+ALT0021,L0243,Low Score,Medium,Closed
+ALT0022,L0238,Assignment Missing,High,Open
+ALT0023,L0085,Inactive User,High,Open
+ALT0024,L0117,Low Attendance,Low,Open
+ALT0025,L0366,Inactive User,High,Open
+ALT0026,L0053,Low Attendance,High,In Progress
+ALT0027,L0299,Inactive User,Medium,In Progress
+ALT0028,L0235,Inactive User,Low,In Progress
+ALT0029,L0052,Low Attendance,Medium,Open
+ALT0030,L0131,Low Score,High,Closed
+ALT0031,L0014,Inactive User,Medium,Closed
+ALT0032,L0313,Low Attendance,Low,Closed
+ALT0033,L0003,Assignment Missing,High,Closed
+ALT0034,L0368,Inactive User,Low,Open
+ALT0035,L0397,Inactive User,Medium,Closed
+ALT0036,L0046,Assignment Missing,Medium,Open
+ALT0037,L0379,Inactive User,High,Closed
+ALT0038,L0312,Low Attendance,Medium,In Progress
+ALT0039,L0205,Inactive User,Low,Open
+ALT0040,L0045,Low Attendance,High,Closed
+ALT0041,L0256,Low Attendance,Low,Closed
+ALT0042,L0250,Assignment Missing,Medium,In Progress
+ALT0043,L0296,Assignment Missing,High,Closed
+ALT0044,L0190,Assignment Missing,High,In Progress
+ALT0045,L0013,Low Attendance,High,Closed
+ALT0046,L0282,Low Score,High,In Progress
+ALT0047,L0105,Assignment Missing,High,Open
+ALT0048,L0387,Inactive User,High,Closed
+ALT0049,L0188,Low Score,Low,In Progress
+ALT0050,L0266,Low Score,Medium,Open
+ALT0051,L0400,Low Attendance,High,Open
+ALT0052,L0329,Inactive User,High,Open
+ALT0053,L0339,Assignment Missing,High,Closed
+ALT0054,L0341,Low Attendance,Medium,In Progress
+ALT0055,L0364,Assignment Missing,Low,Closed
+ALT0056,L0119,Assignment Missing,Medium,Open
+ALT0057,L0165,Assignment Missing,High,In Progress
+ALT0058,L0238,Low Score,High,Open
+ALT0059,L0064,Low Attendance,Low,In Progress
+ALT0060,L0041,Low Attendance,Low,Open
+ALT0061,L0353,Low Attendance,Medium,Closed
+ALT0062,L0257,Assignment Missing,Medium,In Progress
+ALT0063,L0215,Assignment Missing,Medium,Closed
+ALT0064,L0393,Assignment Missing,Medium,Closed
+ALT0065,L0397,Low Score,High,Open
+ALT0066,L0004,Low Attendance,High,Open
+ALT0067,L0088,Low Attendance,High,In Progress
+ALT0068,L0052,Low Attendance,High,Open
+ALT0069,L0209,Inactive User,Low,Open
+ALT0070,L0353,Assignment Missing,Low,In Progress
+ALT0071,L0129,Low Score,Medium,Open
+ALT0072,L0234,Low Attendance,Low,In Progress
+ALT0073,L0017,Inactive User,Medium,In Progress
+ALT0074,L0043,Low Score,Medium,Closed
+ALT0075,L0364,Low Score,Medium,Closed
+ALT0076,L0194,Low Attendance,Medium,In Progress
+ALT0077,L0370,Assignment Missing,Medium,Open
+ALT0078,L0027,Low Attendance,Low,Closed
+ALT0079,L0211,Low Score,High,Open
+ALT0080,L0103,Inactive User,Medium,Closed
+ALT0081,L0282,Assignment Missing,High,In Progress
+ALT0082,L0021,Low Attendance,Medium,In Progress
+ALT0083,L0106,Low Attendance,High,Closed
+ALT0084,L0377,Low Attendance,Low,Open
+ALT0085,L0354,Low Score,Low,Open
+ALT0086,L0116,Inactive User,High,In Progress
+ALT0087,L0328,Assignment Missing,Medium,Closed
+ALT0088,L0333,Inactive User,High,Closed
+ALT0089,L0096,Inactive User,Low,Closed
+ALT0090,L0237,Assignment Missing,Low,Closed
+ALT0091,L0379,Inactive User,Medium,In Progress
+ALT0092,L0295,Assignment Missing,Medium,In Progress
+ALT0093,L0323,Assignment Missing,High,In Progress
+ALT0094,L0313,Low Attendance,Medium,In Progress
+ALT0095,L0130,Assignment Missing,Low,Closed
+ALT0096,L0153,Inactive User,High,Closed
+ALT0097,L0090,Low Attendance,High,Open
+ALT0098,L0234,Inactive User,Low,In Progress
+ALT0099,L0363,Low Score,Low,Open
+ALT0100,L0020,Assignment Missing,Medium,Open
+ALT0101,L0209,Assignment Missing,Medium,Open
+ALT0102,L0002,Inactive User,Low,In Progress
+ALT0103,L0182,Low Attendance,High,Closed
+ALT0104,L0254,Inactive User,Medium,Closed
+ALT0105,L0103,Low Attendance,High,Closed
+ALT0106,L0184,Assignment Missing,High,Open
+ALT0107,L0067,Assignment Missing,Low,Open
+ALT0108,L0382,Inactive User,Low,Closed
+ALT0109,L0289,Low Score,Medium,In Progress
+ALT0110,L0142,Inactive User,High,Closed
+ALT0111,L0370,Assignment Missing,High,Open
+ALT0112,L0216,Low Attendance,Low,Open
+ALT0113,L0306,Inactive User,Medium,Closed
+ALT0114,L0079,Assignment Missing,Low,Open
+ALT0115,L0144,Low Attendance,Medium,Open
+ALT0116,L0067,Inactive User,Medium,Closed
+ALT0117,L0244,Low Attendance,Medium,Closed
+ALT0118,L0373,Low Attendance,High,Open
+ALT0119,L0227,Assignment Missing,High,Open
+ALT0120,L0288,Assignment Missing,Low,Open
+ALT0121,L0190,Low Score,High,Closed
+ALT0122,L0194,Inactive User,Medium,Closed
+ALT0123,L0108,Low Attendance,Low,In Progress
+ALT0124,L0254,Assignment Missing,High,In Progress
+ALT0125,L0116,Assignment Missing,Low,Open
+ALT0126,L0110,Low Attendance,Medium,In Progress
+ALT0127,L0288,Low Score,Medium,Open
+ALT0128,L0318,Low Attendance,High,In Progress
+ALT0129,L0021,Assignment Missing,High,Open
+ALT0130,L0169,Low Attendance,Low,Closed
+ALT0131,L0213,Low Attendance,Medium,In Progress
+ALT0132,L0012,Assignment Missing,Medium,Open
+ALT0133,L0137,Inactive User,Medium,In Progress
+ALT0134,L0065,Low Attendance,Medium,Closed
+ALT0135,L0169,Low Score,Low,Open
+ALT0136,L0325,Low Score,Medium,Closed
+ALT0137,L0177,Assignment Missing,Low,Open
+ALT0138,L0348,Low Attendance,High,In Progress
+ALT0139,L0294,Assignment Missing,Medium,In Progress
+ALT0140,L0312,Assignment Missing,Medium,In Progress
+ALT0141,L0281,Low Attendance,High,Closed
+ALT0142,L0307,Low Attendance,Medium,In Progress
+ALT0143,L0368,Low Attendance,High,Open
+ALT0144,L0206,Assignment Missing,Low,Open
+ALT0145,L0373,Inactive User,Low,Closed
+ALT0146,L0093,Low Attendance,High,Open
+ALT0147,L0065,Low Score,High,Closed
+ALT0148,L0065,Assignment Missing,Medium,In Progress
+ALT0149,L0020,Inactive User,High,Open
+ALT0150,L0014,Low Score,High,In Progress
+ALT0151,L0360,Low Score,Low,In Progress
+ALT0152,L0181,Low Attendance,High,In Progress
+ALT0153,L0307,Low Attendance,Medium,Open
+ALT0154,L0326,Low Attendance,High,In Progress
+ALT0155,L0291,Inactive User,High,Open
+ALT0156,L0029,Low Score,High,Open
+ALT0157,L0343,Inactive User,High,Closed
+ALT0158,L0010,Low Score,Medium,Closed
+ALT0159,L0139,Inactive User,Medium,In Progress
+ALT0160,L0358,Low Score,High,In Progress
+ALT0161,L0337,Low Attendance,Low,In Progress
+ALT0162,L0071,Assignment Missing,High,Closed
+ALT0163,L0226,Inactive User,High,Closed
+ALT0164,L0041,Low Attendance,Low,In Progress
+ALT0165,L0027,Low Attendance,Medium,In Progress
+ALT0166,L0310,Low Score,Medium,In Progress
+ALT0167,L0039,Inactive User,High,Open
+ALT0168,L0131,Inactive User,Medium,In Progress
+ALT0169,L0124,Inactive User,Medium,In Progress
+ALT0170,L0272,Inactive User,Medium,Open
+ALT0171,L0310,Low Attendance,Low,Open
+ALT0172,L0155,Assignment Missing,Low,In Progress
+ALT0173,L0360,Low Score,High,In Progress
+ALT0174,L0018,Low Attendance,Low,Closed
+ALT0175,L0187,Low Attendance,Medium,Closed
+ALT0176,L0213,Inactive User,High,Open
+ALT0177,L0047,Assignment Missing,Medium,In Progress
+ALT0178,L0284,Low Attendance,Low,In Progress
+ALT0179,L0102,Low Attendance,Medium,Closed
+ALT0180,L0034,Low Score,Low,Closed
+ALT0181,L0010,Inactive User,Medium,In Progress
+ALT0182,L0218,Low Attendance,Medium,Open
+ALT0183,L0242,Low Attendance,High,Closed
+ALT0184,L0234,Inactive User,Low,Open
+ALT0185,L0035,Inactive User,Low,Closed
+ALT0186,L0072,Low Score,High,Closed
+ALT0187,L0223,Low Score,High,Open
+ALT0188,L0188,Assignment Missing,Low,Closed
+ALT0189,L0325,Assignment Missing,High,In Progress
+ALT0190,L0176,Inactive User,High,Open
+ALT0191,L0051,Assignment Missing,Medium,In Progress
+ALT0192,L0288,Low Score,High,Closed
+ALT0193,L0296,Low Score,High,Open
+ALT0194,L0132,Inactive User,Low,Open
+ALT0195,L0168,Low Score,Low,Closed
+ALT0196,L0103,Low Score,Medium,Closed
+ALT0197,L0080,Low Score,Low,Closed
+ALT0198,L0225,Low Score,High,In Progress
+ALT0199,L0172,Low Score,High,Closed
+ALT0200,L0187,Low Score,Low,Closed
+ALT0201,L0373,Inactive User,Medium,In Progress
+ALT0202,L0271,Low Score,Low,In Progress
+ALT0203,L0320,Inactive User,Medium,In Progress
+ALT0204,L0132,Inactive User,High,In Progress
+ALT0205,L0245,Inactive User,Low,Closed
+ALT0206,L0400,Low Score,Low,Open
+ALT0207,L0226,Low Score,Low,In Progress
+ALT0208,L0240,Inactive User,Medium,Closed
+ALT0209,L0287,Assignment Missing,Low,In Progress
+ALT0210,L0015,Low Attendance,Medium,Closed
+ALT0211,L0299,Inactive User,Low,Open
+ALT0212,L0206,Assignment Missing,High,In Progress
+ALT0213,L0370,Low Score,Medium,Closed
+ALT0214,L0122,Assignment Missing,Medium,Closed
+ALT0215,L0271,Low Attendance,High,Open
+ALT0216,L0108,Assignment Missing,High,Closed
+ALT0217,L0114,Inactive User,Low,In Progress
+ALT0218,L0175,Assignment Missing,Low,Open
+ALT0219,L0118,Inactive User,Medium,Closed
+ALT0220,L0291,Low Attendance,Low,In Progress
+ALT0221,L0075,Low Score,Medium,Open
+ALT0222,L0128,Inactive User,Low,Open
+ALT0223,L0244,Low Attendance,Low,In Progress
+ALT0224,L0005,Inactive User,Low,Closed
+ALT0225,L0146,Low Score,Low,Closed
+ALT0226,L0161,Inactive User,Medium,Open
+ALT0227,L0289,Assignment Missing,Medium,Open
+ALT0228,L0075,Inactive User,Low,Closed
+ALT0229,L0392,Assignment Missing,Medium,In Progress
+ALT0230,L0382,Assignment Missing,Low,Open
+ALT0231,L0031,Inactive User,Medium,In Progress
+ALT0232,L0168,Inactive User,High,In Progress
+ALT0233,L0290,Low Score,Medium,Closed
+ALT0234,L0269,Inactive User,Medium,Open
+ALT0235,L0260,Assignment Missing,Low,Closed
+ALT0236,L0106,Low Score,Medium,Closed
+ALT0237,L0075,Low Attendance,Medium,In Progress
+ALT0238,L0228,Inactive User,Low,Closed
+ALT0239,L0375,Low Attendance,High,Closed
+ALT0240,L0126,Low Attendance,Low,In Progress
+ALT0241,L0291,Inactive User,Low,Closed
+ALT0242,L0121,Low Attendance,Low,Closed
+ALT0243,L0115,Assignment Missing,Low,In Progress
+ALT0244,L0244,Inactive User,Low,In Progress
+ALT0245,L0094,Assignment Missing,High,Closed
+ALT0246,L0308,Inactive User,Low,Open
+ALT0247,L0086,Low Attendance,High,In Progress
+ALT0248,L0284,Inactive User,Medium,Open
+ALT0249,L0051,Assignment Missing,Low,Open
+ALT0250,L0208,Low Attendance,High,In Progress
+ALT0251,L0259,Low Score,Medium,In Progress
+ALT0252,L0053,Low Attendance,High,Closed
+ALT0253,L0015,Low Score,Medium,Closed
+ALT0254,L0339,Low Attendance,Medium,Closed
+ALT0255,L0202,Inactive User,Low,In Progress
+ALT0256,L0198,Low Attendance,High,Closed
+ALT0257,L0030,Inactive User,High,Open
+ALT0258,L0317,Assignment Missing,Low,Open
+ALT0259,L0154,Assignment Missing,Medium,Open
+ALT0260,L0198,Inactive User,High,In Progress
+ALT0261,L0245,Low Attendance,High,Closed
+ALT0262,L0064,Low Attendance,Low,Closed
+ALT0263,L0004,Low Score,Low,Closed
+ALT0264,L0023,Low Score,High,In Progress
+ALT0265,L0099,Low Attendance,Medium,Open
+ALT0266,L0356,Assignment Missing,Medium,In Progress
+ALT0267,L0381,Assignment Missing,High,Open
+ALT0268,L0222,Low Attendance,Low,Closed
+ALT0269,L0069,Low Score,Medium,Open
+ALT0270,L0213,Low Score,High,Open
+ALT0271,L0393,Low Attendance,High,In Progress
+ALT0272,L0041,Inactive User,Medium,In Progress
+ALT0273,L0369,Low Attendance,Low,Closed
+ALT0274,L0162,Assignment Missing,Medium,Open
+ALT0275,L0376,Low Attendance,Low,Open
+ALT0276,L0350,Low Attendance,Medium,Open
+ALT0277,L0169,Inactive User,Low,Closed
+ALT0278,L0217,Low Attendance,High,In Progress
+ALT0279,L0074,Low Score,Low,Closed
+ALT0280,L0335,Low Score,High,Closed
+ALT0281,L0133,Low Score,High,In Progress
+ALT0282,L0120,Low Score,High,Closed
+ALT0283,L0179,Inactive User,Low,Open
+ALT0284,L0185,Low Attendance,Medium,In Progress
+ALT0285,L0324,Low Score,High,Closed
+ALT0286,L0063,Inactive User,Medium,In Progress
+ALT0287,L0085,Assignment Missing,Low,Open
+ALT0288,L0236,Assignment Missing,Low,Closed
+ALT0289,L0354,Inactive User,High,Closed
+ALT0290,L0177,Low Score,High,In Progress
+ALT0291,L0079,Inactive User,Medium,Closed
+ALT0292,L0080,Assignment Missing,High,In Progress
+ALT0293,L0062,Low Attendance,Low,Open
+ALT0294,L0328,Low Score,High,Closed
+ALT0295,L0261,Low Attendance,High,In Progress
+ALT0296,L0103,Assignment Missing,Low,Open
+ALT0297,L0062,Low Attendance,Low,Open
+ALT0298,L0167,Assignment Missing,High,In Progress
+ALT0299,L0330,Low Attendance,High,Closed
+ALT0300,L0159,Low Score,Medium,In Progress
+ALT0301,L0212,Inactive User,Low,Closed
+ALT0302,L0279,Inactive User,Medium,In Progress
+ALT0303,L0270,Low Score,Medium,Open
+ALT0304,L0145,Low Attendance,Medium,In Progress
+ALT0305,L0159,Inactive User,Low,Open
+ALT0306,L0216,Low Attendance,High,In Progress
+ALT0307,L0271,Inactive User,Low,In Progress
+ALT0308,L0130,Low Score,High,In Progress
+ALT0309,L0236,Inactive User,Medium,Open
+ALT0310,L0100,Low Score,Low,Closed
+ALT0311,L0194,Inactive User,High,In Progress
+ALT0312,L0374,Inactive User,Low,Closed
+ALT0313,L0235,Low Score,Low,Closed
+ALT0314,L0029,Inactive User,Medium,Open
+ALT0315,L0275,Low Score,Low,Open
+ALT0316,L0163,Assignment Missing,High,Open
+ALT0317,L0005,Inactive User,Low,Open
+ALT0318,L0007,Low Attendance,High,Open
+ALT0319,L0146,Low Score,High,Closed
+ALT0320,L0145,Low Score,Low,Open
+ALT0321,L0142,Low Attendance,High,In Progress
+ALT0322,L0150,Assignment Missing,Low,Open
+ALT0323,L0285,Inactive User,High,Open
+ALT0324,L0248,Low Score,Low,Open
+ALT0325,L0040,Low Attendance,Low,Closed
+ALT0326,L0101,Assignment Missing,Low,Closed
+ALT0327,L0393,Inactive User,High,Closed
+ALT0328,L0228,Assignment Missing,High,Closed
+ALT0329,L0080,Low Score,High,Open
+ALT0330,L0034,Low Score,High,Open
+ALT0331,L0156,Assignment Missing,High,Closed
+ALT0332,L0355,Inactive User,Low,Open
+ALT0333,L0270,Assignment Missing,High,In Progress
+ALT0334,L0074,Low Attendance,Low,Open
+ALT0335,L0090,Low Score,Medium,In Progress
+ALT0336,L0268,Inactive User,Medium,Closed
+ALT0337,L0154,Low Attendance,High,Closed
+ALT0338,L0236,Low Attendance,Low,Open
+ALT0339,L0234,Assignment Missing,Low,Closed
+ALT0340,L0336,Low Attendance,High,In Progress
+ALT0341,L0352,Inactive User,Low,In Progress
+ALT0342,L0070,Low Score,High,Open
+ALT0343,L0106,Assignment Missing,High,In Progress
+ALT0344,L0127,Low Score,Low,Open
+ALT0345,L0176,Inactive User,High,In Progress
+ALT0346,L0370,Inactive User,Low,Open
+ALT0347,L0111,Low Attendance,High,Open
+ALT0348,L0192,Assignment Missing,Medium,Closed
+ALT0349,L0018,Inactive User,High,Open
+ALT0350,L0260,Assignment Missing,Medium,In Progress
+ALT0351,L0186,Inactive User,Medium,In Progress
+ALT0352,L0237,Assignment Missing,High,Closed
+ALT0353,L0063,Inactive User,Medium,In Progress
+ALT0354,L0396,Inactive User,Low,Closed
+ALT0355,L0180,Low Attendance,High,Closed
+ALT0356,L0178,Assignment Missing,High,Open
+ALT0357,L0087,Low Attendance,Medium,Closed
+ALT0358,L0160,Low Score,High,Open
+ALT0359,L0296,Inactive User,Low,Open
+ALT0360,L0222,Assignment Missing,Medium,Open
+ALT0361,L0149,Low Score,High,Closed
+ALT0362,L0190,Inactive User,High,Closed
+ALT0363,L0369,Low Attendance,Medium,Open
+ALT0364,L0071,Inactive User,Low,Closed
+ALT0365,L0124,Low Attendance,High,In Progress
+ALT0366,L0117,Inactive User,Medium,Closed
+ALT0367,L0350,Low Attendance,Low,In Progress
+ALT0368,L0107,Assignment Missing,Medium,In Progress
+ALT0369,L0138,Inactive User,Medium,Closed
+ALT0370,L0258,Inactive User,Low,In Progress
+ALT0371,L0153,Low Score,High,Open
+ALT0372,L0341,Low Attendance,Medium,Closed
+ALT0373,L0300,Assignment Missing,Low,In Progress
+ALT0374,L0164,Low Attendance,Low,Closed
+ALT0375,L0170,Low Score,Medium,In Progress
+ALT0376,L0086,Assignment Missing,Medium,Open
+ALT0377,L0057,Assignment Missing,High,Closed
+ALT0378,L0234,Assignment Missing,Low,Closed
+ALT0379,L0132,Inactive User,Medium,Closed
+ALT0380,L0030,Low Score,High,In Progress
+ALT0381,L0173,Assignment Missing,Medium,In Progress
+ALT0382,L0084,Inactive User,Low,In Progress
+ALT0383,L0300,Assignment Missing,Medium,In Progress
+ALT0384,L0334,Assignment Missing,Low,In Progress
+ALT0385,L0340,Inactive User,High,Open
+ALT0386,L0279,Inactive User,High,Open
+ALT0387,L0363,Inactive User,Medium,In Progress
+ALT0388,L0367,Low Score,Low,Open
+ALT0389,L0296,Assignment Missing,Low,Open
+ALT0390,L0224,Assignment Missing,High,Closed
+ALT0391,L0051,Inactive User,Medium,Open
+ALT0392,L0293,Inactive User,Low,Open
+ALT0393,L0346,Low Score,High,Open
+ALT0394,L0128,Low Score,High,In Progress
+ALT0395,L0397,Low Attendance,High,In Progress
+ALT0396,L0260,Low Attendance,High,Closed
+ALT0397,L0010,Low Score,Medium,Closed
+ALT0398,L0189,Low Score,Medium,In Progress
+ALT0399,L0011,Low Score,Low,In Progress
+ALT0400,L0372,Low Score,Low,In Progress

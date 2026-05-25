@@ -1,0 +1,546 @@
+{
+  "name" : "SABARISH_R-1779731630965",
+  "sourceOrgId" : "5l63eptVHOCeirefNX9cq4",
+  "sourceOrgName" : "K Ramakrishnan College of Engineering",
+  "exportedObjects" : [ {
+    "objectGuid" : "9wkdp72NbbPfu55PZHB2Mj",
+    "objectName" : "m_Load_Activity",
+    "objectType" : "DTEMPLATE",
+    "path" : "/Explore/SABARISH_R",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A1700000000000T"
+      },
+      "objectRefs" : [ "4yGLO2KMVU7k9vLfufPfqs", "4a9F7lothkTh0KhcuV2fuL" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : "",
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "6onZUImgTlfiAVReNiG4QP",
+    "objectName" : "mt_Load_Course",
+    "objectType" : "MTT",
+    "path" : "/Explore/SABARISH_R",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A0Z00000000000J"
+      },
+      "objectRefs" : [ "4yGLO2KMVU7k9vLfufPfqs", "1KKncNsqJAMjg8NfOymXyO", "4a9F7lothkTh0KhcuV2fuL", "1DwXWmrTW9vjWpn9dbB8SU" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : null,
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "1LabxbcLdDug3L0N83UKE7",
+    "objectName" : "m_Reject_Handling",
+    "objectType" : "DTEMPLATE",
+    "path" : "/Explore/SABARISH_R",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A1700000000000X"
+      },
+      "objectRefs" : [ "4yGLO2KMVU7k9vLfufPfqs", "4a9F7lothkTh0KhcuV2fuL" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : "",
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "4i4qC2yGdjZewe3ltpwse5",
+    "objectName" : "m_Load_Learner",
+    "objectType" : "DTEMPLATE",
+    "path" : "/Explore/Default",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A1700000000000R"
+      },
+      "objectRefs" : [ "4yGLO2KMVU7k9vLfufPfqs", "4a9F7lothkTh0KhcuV2fuL" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : "",
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "72SezDauQURfYIvmTc1wIa",
+    "objectName" : "mt_Generate_Alerts",
+    "objectType" : "MTT",
+    "path" : "/Explore/SABARISH_R",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A0Z00000000000E"
+      },
+      "objectRefs" : [ "4yGLO2KMVU7k9vLfufPfqs", "18ULqbuoUthhOHs2HsoeUa", "4a9F7lothkTh0KhcuV2fuL", "1DwXWmrTW9vjWpn9dbB8SU" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : null,
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "f2wvo0dwhKecloaKzdjf6x",
+    "objectName" : "Default",
+    "objectType" : "Project",
+    "path" : "/Explore",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : null,
+      "objectRefs" : [ ],
+      "contextAttributes" : [ {
+        "name" : "IS_DEF_LOC",
+        "value" : "true"
+      } ],
+      "additionalInfo" : {
+        "description" : "Auto-generated Default Project",
+        "contentType" : null,
+        "documentState" : "COMPLETE"
+      }
+    }
+  }, {
+    "objectGuid" : "1DwXWmrTW9vjWpn9dbB8SU",
+    "objectName" : "LAPTOP-F8JDHSAE",
+    "objectType" : "AgentGroup",
+    "path" : "/SYS",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A25000000000002"
+      },
+      "objectRefs" : [ ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : null,
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "0gqNy370fyCiolzeat2meK",
+    "objectName" : "mt_Reject_Handling",
+    "objectType" : "MTT",
+    "path" : "/Explore/SABARISH_R",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A0Z00000000000F"
+      },
+      "objectRefs" : [ "4yGLO2KMVU7k9vLfufPfqs", "1LabxbcLdDug3L0N83UKE7", "4a9F7lothkTh0KhcuV2fuL", "1DwXWmrTW9vjWpn9dbB8SU" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : null,
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "7YtLvDB07SeizItD3owPu7",
+    "objectName" : "tf_Elearning_Main",
+    "objectType" : "TASKFLOW",
+    "path" : "/Explore/SABARISH_R",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "9dypKwKBqRi92qB-gt-8197946-2026-05-25T13:00:57.975Z::tf.xml"
+      },
+      "objectRefs" : [ "2ghrEwyArY5ddiDcGjJMYa", "6onZUImgTlfiAVReNiG4QP", "72SezDauQURfYIvmTc1wIa", "3EdrQrvgL8SklT1LO63NyK", "770D9HuzpIMfBOJwYjBomc", "8SVrhe5nUo3fh3eNe5oZy4", "atYC9j9HfEUjkI0QyrfkCe" ],
+      "contextAttributes" : null,
+      "additionalInfo" : {
+        "description" : "",
+        "contentType" : "application/json; charset=utf-8",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "18ULqbuoUthhOHs2HsoeUa",
+    "objectName" : "m_Generate_Alerts",
+    "objectType" : "DTEMPLATE",
+    "path" : "/Explore/SABARISH_R",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A1700000000000W"
+      },
+      "objectRefs" : [ "4yGLO2KMVU7k9vLfufPfqs", "4a9F7lothkTh0KhcuV2fuL" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : "",
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "3EdrQrvgL8SklT1LO63NyK",
+    "objectName" : "mt_Course_Analytics",
+    "objectType" : "MTT",
+    "path" : "/Explore/SABARISH_R",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A0Z00000000000G"
+      },
+      "objectRefs" : [ "4yGLO2KMVU7k9vLfufPfqs", "lpCSEeg99edfwE9LbTXXKC", "4a9F7lothkTh0KhcuV2fuL", "1DwXWmrTW9vjWpn9dbB8SU" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : null,
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "2lDedpnXyRNjOUQnBnRxM0",
+    "objectName" : "m_Load_Certifications",
+    "objectType" : "DTEMPLATE",
+    "path" : "/Explore/SABARISH_R",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A1700000000000V"
+      },
+      "objectRefs" : [ "4yGLO2KMVU7k9vLfufPfqs", "4a9F7lothkTh0KhcuV2fuL" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : "",
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "2ghrEwyArY5ddiDcGjJMYa",
+    "objectName" : "mt_Load_Learner",
+    "objectType" : "MTT",
+    "path" : "/Explore/SABARISH_R",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A0Z00000000000I"
+      },
+      "objectRefs" : [ "4yGLO2KMVU7k9vLfufPfqs", "4a9F7lothkTh0KhcuV2fuL", "4i4qC2yGdjZewe3ltpwse5", "1DwXWmrTW9vjWpn9dbB8SU" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : null,
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "4yGLO2KMVU7k9vLfufPfqs",
+    "objectName" : "hackathon_file",
+    "objectType" : "Connection",
+    "path" : "/SYS",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A0B00000000000C"
+      },
+      "objectRefs" : [ "1DwXWmrTW9vjWpn9dbB8SU" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : "",
+        "contentType" : "JSON",
+        "documentState" : "COMPLETE"
+      }
+    }
+  }, {
+    "objectGuid" : "lpCSEeg99edfwE9LbTXXKC",
+    "objectName" : "m_Course_Analytics",
+    "objectType" : "DTEMPLATE",
+    "path" : "/Explore/SABARISH_R",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A1700000000000Y"
+      },
+      "objectRefs" : [ "4yGLO2KMVU7k9vLfufPfqs", "4a9F7lothkTh0KhcuV2fuL" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : "",
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "4a9F7lothkTh0KhcuV2fuL",
+    "objectName" : "hackathon",
+    "objectType" : "Connection",
+    "path" : "/SYS",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A0B00000000000B"
+      },
+      "objectRefs" : [ "1DwXWmrTW9vjWpn9dbB8SU" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : "",
+        "contentType" : "JSON",
+        "documentState" : "COMPLETE"
+      }
+    }
+  }, {
+    "objectGuid" : "770D9HuzpIMfBOJwYjBomc",
+    "objectName" : "mt_Load_Activity",
+    "objectType" : "MTT",
+    "path" : "/Explore/SABARISH_R",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A0Z00000000000K"
+      },
+      "objectRefs" : [ "4yGLO2KMVU7k9vLfufPfqs", "9wkdp72NbbPfu55PZHB2Mj", "4a9F7lothkTh0KhcuV2fuL", "1DwXWmrTW9vjWpn9dbB8SU" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : null,
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "1KKncNsqJAMjg8NfOymXyO",
+    "objectName" : "m_Load_Course",
+    "objectType" : "DTEMPLATE",
+    "path" : "/Explore/Default",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A1700000000000S"
+      },
+      "objectRefs" : [ "4yGLO2KMVU7k9vLfufPfqs", "4a9F7lothkTh0KhcuV2fuL" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : "",
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "8SVrhe5nUo3fh3eNe5oZy4",
+    "objectName" : "mt_Top_Learners",
+    "objectType" : "MTT",
+    "path" : "/Explore/SABARISH_R",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A0Z00000000000L"
+      },
+      "objectRefs" : [ "4yGLO2KMVU7k9vLfufPfqs", "4a9F7lothkTh0KhcuV2fuL", "1DwXWmrTW9vjWpn9dbB8SU", "0ocXDrBHCIBcjhbD2uoSAy" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : null,
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "atYC9j9HfEUjkI0QyrfkCe",
+    "objectName" : "mt_load_certificate",
+    "objectType" : "MTT",
+    "path" : "/Explore/SABARISH_R",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A0Z00000000000M"
+      },
+      "objectRefs" : [ "4yGLO2KMVU7k9vLfufPfqs", "4a9F7lothkTh0KhcuV2fuL", "1DwXWmrTW9vjWpn9dbB8SU", "2lDedpnXyRNjOUQnBnRxM0" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : null,
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "5oeIrNSmzFfjL2lyQokz0e",
+    "objectName" : "SABARISH_R",
+    "objectType" : "Project",
+    "path" : "/Explore",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : null,
+      "objectRefs" : [ ],
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "",
+        "contentType" : "Binary",
+        "documentState" : "COMPLETE"
+      }
+    }
+  }, {
+    "objectGuid" : "0ocXDrBHCIBcjhbD2uoSAy",
+    "objectName" : "m_Top_Learners",
+    "objectType" : "DTEMPLATE",
+    "path" : "/Explore/SABARISH_R",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01DN4A1700000000000Z"
+      },
+      "objectRefs" : [ "4yGLO2KMVU7k9vLfufPfqs", "4a9F7lothkTh0KhcuV2fuL" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : "",
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  } ]
+}

@@ -1,0 +1,401 @@
+course_id,course_name,instructor_name,category,course_status
+C0001,Cyber Security Mastery 1,Ashley Barron,Cyber Security,Open
+C0002,Cyber Security Mastery 2,Brent Reid,Programming,Ongoing
+C0003,Programming Mastery 3,Brittney Hartman,Cyber Security,Ongoing
+C0004,Programming Mastery 4,Kayla Green,Programming,Ongoing
+C0005,Data Science Mastery 5,Kevin Johnson,Programming,Closed
+C0006,Data Science Mastery 6,Tamara Morton,Data Science,Ongoing
+C0007,Cloud Mastery 7,Thomas Patel,Cyber Security,Open
+C0008,Cyber Security Mastery 8,Michael Smith,Cloud,Open
+C0009,Cloud Mastery 9,Terrence Marshall,AI,Closed
+C0010,Programming Mastery 10,Caroline Beasley,AI,Ongoing
+C0011,Data Science Mastery 11,Billy Dillon,Cloud,Open
+C0012,AI Mastery 12,Kevin Gregory,Cyber Security,Open
+C0013,Data Science Mastery 13,Stephanie Mayo,Data Science,Ongoing
+C0014,Cyber Security Mastery 14,Patricia Williams,AI,Ongoing
+C0015,AI Mastery 15,Tamara Ramirez,AI,Open
+C0016,AI Mastery 16,Tommy Phelps,Programming,Open
+C0017,Cyber Security Mastery 17,Steven Bennett,Cloud,Ongoing
+C0018,AI Mastery 18,Kerri Kane,Data Science,Closed
+C0019,Data Science Mastery 19,Jillian Tanner,Programming,Open
+C0020,Cyber Security Mastery 20,Peter Lewis,AI,Closed
+C0021,Data Science Mastery 21,Timothy Hernandez,Cyber Security,Closed
+C0022,Cloud Mastery 22,Christina Terry,AI,Ongoing
+C0023,Data Science Mastery 23,Jacob Jones,Data Science,Closed
+C0024,AI Mastery 24,Stephen Randall,Cyber Security,Open
+C0025,Data Science Mastery 25,Jillian Fuentes,Cloud,Closed
+C0026,Cloud Mastery 26,Kim Acosta,AI,Ongoing
+C0027,Cloud Mastery 27,Derek Evans,Data Science,Ongoing
+C0028,Data Science Mastery 28,Kelly Brewer,Data Science,Ongoing
+C0029,Cloud Mastery 29,James Gregory,Cyber Security,Ongoing
+C0030,Programming Mastery 30,Daniel Jackson,Cyber Security,Open
+C0031,Cloud Mastery 31,William Adkins,Cloud,Closed
+C0032,Cloud Mastery 32,Jennifer Bradley,Cloud,Ongoing
+C0033,Cloud Mastery 33,Andrew Powell,Cloud,Ongoing
+C0034,AI Mastery 34,Aaron Jackson PhD,Data Science,Open
+C0035,Cyber Security Mastery 35,Anthony Hernandez,Cyber Security,Closed
+C0036,Data Science Mastery 36,Thomas Perez,Programming,Open
+C0037,Data Science Mastery 37,Amanda Garcia,AI,Open
+C0038,Cyber Security Mastery 38,Jamie Reyes,Cyber Security,Open
+C0039,Cyber Security Mastery 39,Raymond Powell,Programming,Ongoing
+C0040,AI Mastery 40,Daniel Kennedy,Cyber Security,Ongoing
+C0041,Cyber Security Mastery 41,Mary Coffey DVM,Data Science,Open
+C0042,Cyber Security Mastery 42,Amy Morgan,AI,Open
+C0043,Data Science Mastery 43,Aaron Cortez,AI,Ongoing
+C0044,Programming Mastery 44,Sylvia Hayes,Data Science,Closed
+C0045,Cyber Security Mastery 45,Melissa Brooks,Cyber Security,Closed
+C0046,Cyber Security Mastery 46,Laura Wright,AI,Open
+C0047,Cyber Security Mastery 47,Madison Haynes,Cyber Security,Open
+C0048,Programming Mastery 48,Daniel Bell,Cloud,Open
+C0049,Cyber Security Mastery 49,Mariah Porter,Programming,Closed
+C0050,AI Mastery 50,April Nolan,Programming,Closed
+C0051,Data Science Mastery 51,Mr. Gregory Boyle DDS,Cyber Security,Ongoing
+C0052,AI Mastery 52,Carolyn Smith,Cyber Security,Open
+C0053,Cyber Security Mastery 53,Carl Weber,Cloud,Open
+C0054,Cyber Security Mastery 54,Charles Vasquez,Data Science,Closed
+C0055,Programming Mastery 55,Christopher Krause,Data Science,Open
+C0056,AI Mastery 56,Melinda Jenkins,Data Science,Open
+C0057,Programming Mastery 57,Edward Vaughn,AI,Closed
+C0058,Programming Mastery 58,Alex Miles,AI,Open
+C0059,Cloud Mastery 59,Andrea Perez,Data Science,Closed
+C0060,Cyber Security Mastery 60,David Morgan,Cyber Security,Ongoing
+C0061,Programming Mastery 61,Amy Caldwell,Data Science,Closed
+C0062,Programming Mastery 62,Angela Davis,Programming,Closed
+C0063,Programming Mastery 63,Douglas Marshall,AI,Open
+C0064,Cloud Mastery 64,Gina Simmons,Data Science,Ongoing
+C0065,AI Mastery 65,Charles Martin,Cloud,Closed
+C0066,Programming Mastery 66,Julia Greene,Cyber Security,Ongoing
+C0067,Cyber Security Mastery 67,Caleb Smith,Data Science,Closed
+C0068,Cloud Mastery 68,Melissa Rogers,Programming,Open
+C0069,AI Mastery 69,Olivia Williams,Cloud,Open
+C0070,Cloud Mastery 70,Vanessa Young,AI,Closed
+C0071,AI Mastery 71,Lisa Johnson,Programming,Open
+C0072,Cloud Mastery 72,Christina Osborne,Data Science,Closed
+C0073,Cyber Security Mastery 73,Lisa Roberts,AI,Open
+C0074,Programming Mastery 74,Lori Torres,Data Science,Open
+C0075,AI Mastery 75,Scott Gonzalez,Cloud,Closed
+C0076,Cyber Security Mastery 76,Donald Reynolds,Data Science,Ongoing
+C0077,Programming Mastery 77,Brittney Russell,Cyber Security,Ongoing
+C0078,Data Science Mastery 78,Robert Campbell,Data Science,Closed
+C0079,Cloud Mastery 79,Teresa White,Data Science,Ongoing
+C0080,Cloud Mastery 80,Robin Reed,Data Science,Ongoing
+C0081,Data Science Mastery 81,Amy Wilson,AI,Open
+C0082,Cyber Security Mastery 82,Keith Gonzalez,Cyber Security,Closed
+C0083,Programming Mastery 83,Brian Cook,Programming,Open
+C0084,AI Mastery 84,Jack Smith,Data Science,Open
+C0085,Cloud Mastery 85,Matthew Padilla,Cloud,Ongoing
+C0086,Programming Mastery 86,Stephanie Simpson,Cloud,Closed
+C0087,Cloud Mastery 87,Katherine Williams,Cyber Security,Ongoing
+C0088,Data Science Mastery 88,Robin Smith,AI,Ongoing
+C0089,Cyber Security Mastery 89,Amanda Walker,AI,Ongoing
+C0090,Data Science Mastery 90,Nicolas Griffin,Programming,Ongoing
+C0091,Data Science Mastery 91,Jason Fitzgerald,Data Science,Open
+C0092,AI Mastery 92,Don White,Data Science,Open
+C0093,Data Science Mastery 93,Misty Francis,Cloud,Open
+C0094,AI Mastery 94,Dr. Roy Andrade,AI,Ongoing
+C0095,Cyber Security Mastery 95,Michael Taylor,AI,Closed
+C0096,Cyber Security Mastery 96,Nicole Lucas,AI,Open
+C0097,Cloud Mastery 97,Thomas Ward,Programming,Open
+C0098,Cyber Security Mastery 98,Melissa Brown,Cyber Security,Closed
+C0099,AI Mastery 99,Brenda Herring,Data Science,Ongoing
+C0100,Cyber Security Mastery 100,Marcus Forbes,Data Science,Closed
+C0101,Cyber Security Mastery 101,Rebecca Owen,Data Science,Open
+C0102,Cloud Mastery 102,Jessica Jensen,Cloud,Closed
+C0103,Programming Mastery 103,Jeremy Johnson,Data Science,Closed
+C0104,Data Science Mastery 104,Melissa Martin,Programming,Ongoing
+C0105,Cloud Mastery 105,Ryan Burns,Data Science,Ongoing
+C0106,Programming Mastery 106,John Blanchard,Cloud,Ongoing
+C0107,Cyber Security Mastery 107,James Little,Cyber Security,Open
+C0108,Cyber Security Mastery 108,Allen Murray,Cyber Security,Ongoing
+C0109,AI Mastery 109,Alexis Soto,Cloud,Closed
+C0110,Data Science Mastery 110,Pam Gonzales,Cyber Security,Ongoing
+C0111,Data Science Mastery 111,Thomas Wood,Data Science,Open
+C0112,Programming Mastery 112,Alexander Williams,AI,Closed
+C0113,Cloud Mastery 113,Kevin Payne,AI,Ongoing
+C0114,Cyber Security Mastery 114,Katie Campbell,AI,Open
+C0115,Programming Mastery 115,Ralph Hamilton,Cyber Security,Closed
+C0116,Data Science Mastery 116,Casey Fitzgerald,Cloud,Ongoing
+C0117,Cyber Security Mastery 117,Tanya Ramirez,Cloud,Open
+C0118,Programming Mastery 118,Kevin Baker,Programming,Ongoing
+C0119,Programming Mastery 119,Shane Taylor,Cyber Security,Ongoing
+C0120,Programming Mastery 120,Mallory Winters,Cyber Security,Closed
+C0121,AI Mastery 121,Stacey Hall,Programming,Ongoing
+C0122,AI Mastery 122,Matthew Chandler,Cyber Security,Ongoing
+C0123,Programming Mastery 123,Melanie Roth,Data Science,Closed
+C0124,Cyber Security Mastery 124,Curtis Greene,AI,Closed
+C0125,Programming Mastery 125,Carlos Anderson,Cyber Security,Open
+C0126,Cloud Mastery 126,Natasha Harrison,Data Science,Open
+C0127,Cloud Mastery 127,Gregory Rogers,Cloud,Closed
+C0128,Cloud Mastery 128,Kevin Harvey,Cyber Security,Ongoing
+C0129,AI Mastery 129,John Graham,Cloud,Ongoing
+C0130,Cloud Mastery 130,Krista Martin,Cyber Security,Ongoing
+C0131,Cyber Security Mastery 131,Valerie Harris,Cyber Security,Ongoing
+C0132,Cloud Mastery 132,Amanda Romero,Cyber Security,Ongoing
+C0133,Cloud Mastery 133,Alyssa Nguyen,Data Science,Open
+C0134,Programming Mastery 134,Jason Reynolds,Programming,Open
+C0135,AI Mastery 135,Miranda Savage,Data Science,Ongoing
+C0136,AI Mastery 136,Michael Lopez,Cyber Security,Closed
+C0137,Data Science Mastery 137,Terri Lawson MD,Cloud,Ongoing
+C0138,Cyber Security Mastery 138,John Rodriguez,Data Science,Ongoing
+C0139,Data Science Mastery 139,Aaron Tucker,Data Science,Ongoing
+C0140,Data Science Mastery 140,Anna Brown,Data Science,Closed
+C0141,Cyber Security Mastery 141,Kevin Schneider,Programming,Open
+C0142,Data Science Mastery 142,Mrs. Kylie Sloan,Cyber Security,Ongoing
+C0143,Cloud Mastery 143,Michael Dominguez,Programming,Ongoing
+C0144,Cyber Security Mastery 144,Jamie Rose,Programming,Ongoing
+C0145,Programming Mastery 145,Angela Gutierrez,AI,Open
+C0146,Cloud Mastery 146,Brianna Hart,Data Science,Closed
+C0147,Cloud Mastery 147,Jillian Thomas,AI,Closed
+C0148,AI Mastery 148,Shirley Clark,AI,Ongoing
+C0149,Cloud Mastery 149,Bonnie Tyler,Data Science,Open
+C0150,AI Mastery 150,Michael Riley,Data Science,Open
+C0151,AI Mastery 151,Michael Holland,Data Science,Open
+C0152,AI Mastery 152,Ryan Davis,Programming,Ongoing
+C0153,Data Science Mastery 153,Frederick Rivera,Data Science,Closed
+C0154,Cloud Mastery 154,Miranda Mann,Programming,Open
+C0155,Cloud Mastery 155,Sara Bishop,Cloud,Open
+C0156,Cyber Security Mastery 156,Christian Luna,Data Science,Ongoing
+C0157,Cyber Security Mastery 157,Cindy Taylor,Cloud,Open
+C0158,AI Mastery 158,William Brown,Cyber Security,Ongoing
+C0159,AI Mastery 159,Anthony Carr,AI,Closed
+C0160,Cyber Security Mastery 160,Elizabeth Baker DVM,Data Science,Closed
+C0161,Cloud Mastery 161,Keith Francis,Programming,Ongoing
+C0162,Data Science Mastery 162,Philip Washington,Data Science,Open
+C0163,Programming Mastery 163,Lori Johnson,AI,Ongoing
+C0164,Cloud Mastery 164,Nicholas Mckay,Programming,Closed
+C0165,Programming Mastery 165,Susan Rodriguez,Cyber Security,Closed
+C0166,Cloud Mastery 166,Barry Castro,Cyber Security,Ongoing
+C0167,Cyber Security Mastery 167,Kayla Crawford,Programming,Open
+C0168,AI Mastery 168,Jose Chavez,Cloud,Open
+C0169,Cyber Security Mastery 169,Dr. Ronald Conrad,Cyber Security,Open
+C0170,Data Science Mastery 170,Mary Rice,Data Science,Ongoing
+C0171,AI Mastery 171,Danielle Short,Cyber Security,Ongoing
+C0172,Data Science Mastery 172,Robert Stein,Cloud,Open
+C0173,Cyber Security Mastery 173,Andre Griffin,AI,Open
+C0174,Cloud Mastery 174,Katrina Morris,Cyber Security,Ongoing
+C0175,Programming Mastery 175,Cynthia Lewis,Data Science,Open
+C0176,Cyber Security Mastery 176,Sheila Golden,Cloud,Open
+C0177,Data Science Mastery 177,Robert Walker MD,Data Science,Open
+C0178,Data Science Mastery 178,Robert Cook,Programming,Ongoing
+C0179,Cloud Mastery 179,Carrie Gomez,AI,Open
+C0180,Cloud Mastery 180,William Martinez,Cloud,Closed
+C0181,Cyber Security Mastery 181,Katelyn Coleman,Cyber Security,Closed
+C0182,Cyber Security Mastery 182,Tina Harding,Programming,Open
+C0183,Cloud Mastery 183,Michael Allison,AI,Ongoing
+C0184,Data Science Mastery 184,Trevor Phillips,Data Science,Open
+C0185,Programming Mastery 185,John Nelson,Data Science,Open
+C0186,Data Science Mastery 186,Laura Holt,Cloud,Open
+C0187,Data Science Mastery 187,James Rose,Programming,Open
+C0188,AI Mastery 188,Marcus Gray,Cloud,Ongoing
+C0189,AI Mastery 189,Brandon Hogan,Programming,Closed
+C0190,AI Mastery 190,Michelle Oneill,AI,Open
+C0191,Data Science Mastery 191,Courtney Dennis,Programming,Closed
+C0192,Cyber Security Mastery 192,Donald Baldwin,Cloud,Closed
+C0193,Data Science Mastery 193,Erik Butler,Cloud,Open
+C0194,Data Science Mastery 194,Lisa Marshall,Cyber Security,Closed
+C0195,Cyber Security Mastery 195,Katherine Alexander,Data Science,Ongoing
+C0196,Cloud Mastery 196,Kimberly Copeland,AI,Closed
+C0197,AI Mastery 197,Emily Greene,Data Science,Ongoing
+C0198,Cloud Mastery 198,Mario Anthony,Programming,Ongoing
+C0199,Cyber Security Mastery 199,Rachel Johns,AI,Open
+C0200,Programming Mastery 200,Mark Mclaughlin,Programming,Closed
+C0201,Cyber Security Mastery 201,William Young,AI,Closed
+C0202,Cloud Mastery 202,Gloria Torres,Cyber Security,Open
+C0203,AI Mastery 203,Billy Black,AI,Ongoing
+C0204,Data Science Mastery 204,Bryan Gross,Data Science,Open
+C0205,Data Science Mastery 205,Steven Floyd,Programming,Ongoing
+C0206,Cyber Security Mastery 206,Meghan Newton,Cloud,Open
+C0207,Programming Mastery 207,Miguel Fisher,Cloud,Ongoing
+C0208,Cyber Security Mastery 208,Rebecca Hayden,AI,Closed
+C0209,AI Mastery 209,Christopher Cox,Programming,Open
+C0210,AI Mastery 210,Thomas Allen,Data Science,Open
+C0211,Data Science Mastery 211,Marcus Castro,Data Science,Open
+C0212,AI Mastery 212,Darlene Mcdowell,Programming,Ongoing
+C0213,Programming Mastery 213,Derek Wallace,Cyber Security,Open
+C0214,Programming Mastery 214,Patricia Holt,Data Science,Ongoing
+C0215,AI Mastery 215,Shawn Simmons,AI,Closed
+C0216,Data Science Mastery 216,Luis Vasquez,AI,Open
+C0217,Programming Mastery 217,John Smith,AI,Ongoing
+C0218,Programming Mastery 218,Thomas Pierce,Cloud,Open
+C0219,AI Mastery 219,Richard Case,Cloud,Closed
+C0220,Data Science Mastery 220,Janet Brooks,Cloud,Ongoing
+C0221,Programming Mastery 221,Troy Riley,Cyber Security,Open
+C0222,Cyber Security Mastery 222,Dan Johnson,Cyber Security,Closed
+C0223,Data Science Mastery 223,Mr. William Allen DDS,Data Science,Open
+C0224,AI Mastery 224,Eric Anderson,AI,Closed
+C0225,Cyber Security Mastery 225,Jennifer Bowers,Data Science,Open
+C0226,AI Mastery 226,Randy Taylor,Programming,Open
+C0227,Programming Mastery 227,Christopher Foley,Data Science,Closed
+C0228,Programming Mastery 228,Nicholas Ramirez,Cyber Security,Closed
+C0229,Data Science Mastery 229,Christopher Hernandez,Cloud,Ongoing
+C0230,Cyber Security Mastery 230,Nicholas Roberts,Programming,Closed
+C0231,AI Mastery 231,Sydney Lucas,Cyber Security,Open
+C0232,Cyber Security Mastery 232,Selena Riddle,Programming,Closed
+C0233,AI Mastery 233,Tricia Gonzales,AI,Closed
+C0234,Data Science Mastery 234,Paul Gonzalez,Programming,Open
+C0235,Cloud Mastery 235,Dawn Smith,Data Science,Closed
+C0236,Cloud Mastery 236,Kirsten Miller,Cloud,Ongoing
+C0237,Cloud Mastery 237,Karen Joyce,Data Science,Open
+C0238,Cyber Security Mastery 238,James Cox,AI,Open
+C0239,AI Mastery 239,Tonya Thomas,Programming,Ongoing
+C0240,Programming Mastery 240,Jason Cole,Cloud,Open
+C0241,Cyber Security Mastery 241,Maria Weber,Cyber Security,Open
+C0242,Cloud Mastery 242,Priscilla Miller,Programming,Closed
+C0243,Programming Mastery 243,Glenn Reed,Cloud,Open
+C0244,Cloud Mastery 244,Gary Porter,Cloud,Ongoing
+C0245,Cloud Mastery 245,Jeffrey Hooper,Data Science,Open
+C0246,Data Science Mastery 246,Sharon Jackson,Cloud,Open
+C0247,Cloud Mastery 247,Mr. Ronald Mcdonald,Cyber Security,Closed
+C0248,Data Science Mastery 248,Mark Johnston,Programming,Closed
+C0249,AI Mastery 249,Jeffrey Ramirez,Data Science,Open
+C0250,Data Science Mastery 250,Terry Garcia,AI,Closed
+C0251,Data Science Mastery 251,Timothy Benton PhD,Cyber Security,Open
+C0252,Programming Mastery 252,Anna Brown,Data Science,Closed
+C0253,Programming Mastery 253,Sarah Robinson,Data Science,Closed
+C0254,Programming Mastery 254,Mitchell Moore,Data Science,Closed
+C0255,Data Science Mastery 255,Sarah Coleman,Programming,Open
+C0256,Cloud Mastery 256,Christine Bell,AI,Closed
+C0257,Data Science Mastery 257,Timothy Morales,AI,Closed
+C0258,Data Science Mastery 258,Christina Garcia,Programming,Open
+C0259,Cyber Security Mastery 259,Eric Maynard,Data Science,Ongoing
+C0260,Data Science Mastery 260,Terri Gardner DVM,Cloud,Closed
+C0261,Programming Mastery 261,Jessica Ballard,Cyber Security,Open
+C0262,Cloud Mastery 262,Gail Barber,AI,Closed
+C0263,Programming Mastery 263,Emily Scott,Cloud,Ongoing
+C0264,AI Mastery 264,Heather Walls,AI,Open
+C0265,Cyber Security Mastery 265,Vicki Swanson,Data Science,Open
+C0266,AI Mastery 266,Kelly Adams,AI,Closed
+C0267,Cyber Security Mastery 267,Sheila Armstrong,AI,Open
+C0268,Cyber Security Mastery 268,Brenda Moran,Programming,Ongoing
+C0269,Cyber Security Mastery 269,Rebecca Shepherd,Programming,Open
+C0270,AI Mastery 270,Melanie Gonzales,Programming,Ongoing
+C0271,Data Science Mastery 271,Gary Cooley,Data Science,Open
+C0272,Cloud Mastery 272,Brenda Alexander,Cyber Security,Ongoing
+C0273,Cloud Mastery 273,Richard Gardner,Cyber Security,Closed
+C0274,Cloud Mastery 274,Tyler Coleman,Data Science,Ongoing
+C0275,Data Science Mastery 275,Emily Preston,Cyber Security,Open
+C0276,Data Science Mastery 276,Alexandria Turner,AI,Open
+C0277,Data Science Mastery 277,Linda Wheeler,Cyber Security,Ongoing
+C0278,AI Mastery 278,Levi Stevens,Data Science,Ongoing
+C0279,Cloud Mastery 279,Brenda Russo,Data Science,Open
+C0280,Data Science Mastery 280,Leah Hawkins,Cloud,Ongoing
+C0281,Cloud Mastery 281,Gilbert Torres,Cyber Security,Closed
+C0282,Cloud Mastery 282,Caitlin Branch,Programming,Open
+C0283,Cloud Mastery 283,Ricky Neal,Data Science,Ongoing
+C0284,Data Science Mastery 284,Roger Sullivan,Cloud,Closed
+C0285,Data Science Mastery 285,Leslie Lopez,AI,Closed
+C0286,Programming Mastery 286,Corey Robles,Programming,Open
+C0287,Data Science Mastery 287,Alicia Estrada,Cyber Security,Closed
+C0288,Programming Mastery 288,Ralph Rosario,Programming,Ongoing
+C0289,AI Mastery 289,Ryan Lynch,Cyber Security,Closed
+C0290,AI Mastery 290,Joshua Moore,AI,Closed
+C0291,Cyber Security Mastery 291,Christine Peterson,Cyber Security,Closed
+C0292,Data Science Mastery 292,Michael Kelly,Data Science,Ongoing
+C0293,Programming Mastery 293,Perry Gonzalez,AI,Ongoing
+C0294,Programming Mastery 294,Kirsten Ramsey,Data Science,Ongoing
+C0295,Programming Mastery 295,Cynthia Robinson,Cloud,Ongoing
+C0296,Cyber Security Mastery 296,Joshua Rasmussen,AI,Open
+C0297,Programming Mastery 297,Todd Castro,Data Science,Ongoing
+C0298,AI Mastery 298,Jenna Richardson,Cyber Security,Closed
+C0299,Cyber Security Mastery 299,Mary Parker,Data Science,Ongoing
+C0300,Data Science Mastery 300,Nicholas Cox,Data Science,Ongoing
+C0301,AI Mastery 301,Vanessa Harris,Cyber Security,Open
+C0302,AI Mastery 302,Leah Cooper,Programming,Closed
+C0303,Programming Mastery 303,Kenneth Allen,Data Science,Open
+C0304,Data Science Mastery 304,Richard Scott,Data Science,Open
+C0305,Data Science Mastery 305,Shane White,Programming,Open
+C0306,Cloud Mastery 306,Thomas Allen,Programming,Closed
+C0307,Cyber Security Mastery 307,Karen Chan,Programming,Ongoing
+C0308,Cloud Mastery 308,Aaron Williams,Programming,Closed
+C0309,Cloud Mastery 309,Dr. Lindsay Delgado,Programming,Ongoing
+C0310,AI Mastery 310,Randy Shah,Programming,Ongoing
+C0311,AI Mastery 311,Spencer Mccarty,AI,Open
+C0312,Programming Mastery 312,Thomas Rowe,Cyber Security,Closed
+C0313,AI Mastery 313,Jill Torres,Cyber Security,Ongoing
+C0314,Programming Mastery 314,Ryan Sims,Programming,Open
+C0315,Cloud Mastery 315,Jeffrey Vaughn,AI,Closed
+C0316,Cyber Security Mastery 316,Matthew Burke,Cyber Security,Ongoing
+C0317,Data Science Mastery 317,Michael Russo,Cloud,Closed
+C0318,Cloud Mastery 318,Joseph Roberts,Cloud,Closed
+C0319,Programming Mastery 319,Samantha Rivera,Data Science,Open
+C0320,Cyber Security Mastery 320,Justin Casey,Data Science,Closed
+C0321,Programming Mastery 321,Daniel Hudson,AI,Closed
+C0322,Cloud Mastery 322,Stephanie Fields,Data Science,Ongoing
+C0323,Programming Mastery 323,Alejandro Miller,Data Science,Ongoing
+C0324,Cloud Mastery 324,Lisa Jackson,AI,Closed
+C0325,AI Mastery 325,Megan Combs,Data Science,Closed
+C0326,Cyber Security Mastery 326,Gary Edwards,Data Science,Open
+C0327,Data Science Mastery 327,Lauren Miller,Data Science,Closed
+C0328,AI Mastery 328,Edward Rodriguez,AI,Ongoing
+C0329,Cyber Security Mastery 329,Lisa Church,Data Science,Ongoing
+C0330,Cyber Security Mastery 330,Jean Williams,Data Science,Ongoing
+C0331,AI Mastery 331,Daniel Gomez,AI,Ongoing
+C0332,Programming Mastery 332,Christopher Robinson,Cyber Security,Closed
+C0333,AI Mastery 333,Sydney Wilkins,AI,Ongoing
+C0334,AI Mastery 334,Ruth West,Data Science,Open
+C0335,Data Science Mastery 335,Robert Stevens,AI,Ongoing
+C0336,Cyber Security Mastery 336,Carl Miller,Data Science,Open
+C0337,Data Science Mastery 337,Christy Fleming,Cloud,Open
+C0338,Data Science Mastery 338,Grace Tucker,Programming,Open
+C0339,Data Science Mastery 339,Robert Peters,Cloud,Closed
+C0340,Cyber Security Mastery 340,Grant Bailey,Programming,Closed
+C0341,Cloud Mastery 341,Jon Ortiz,Programming,Open
+C0342,Data Science Mastery 342,Karen Peterson,Cloud,Closed
+C0343,Data Science Mastery 343,Michael Washington,AI,Closed
+C0344,Data Science Mastery 344,Margaret Flores,Data Science,Closed
+C0345,Cloud Mastery 345,James Patel,Cloud,Ongoing
+C0346,Programming Mastery 346,Michelle Reed,Cyber Security,Ongoing
+C0347,Cyber Security Mastery 347,Shelia Hernandez,Cyber Security,Ongoing
+C0348,Cloud Mastery 348,Paul Haynes,Cloud,Open
+C0349,Cyber Security Mastery 349,Christopher Gibson,Data Science,Ongoing
+C0350,AI Mastery 350,Jason Garner,AI,Closed
+C0351,Cloud Mastery 351,Stacy Reyes,AI,Open
+C0352,AI Mastery 352,Rebecca Pierce MD,Programming,Open
+C0353,AI Mastery 353,Elizabeth Larson,AI,Closed
+C0354,Data Science Mastery 354,Matthew Casey,Data Science,Ongoing
+C0355,AI Mastery 355,Mr. Steven Hobbs MD,Programming,Ongoing
+C0356,Cyber Security Mastery 356,Martin Macias,Cloud,Closed
+C0357,Programming Mastery 357,Cody Brown,Cyber Security,Closed
+C0358,Cyber Security Mastery 358,Carlos Herrera,Programming,Closed
+C0359,Cloud Mastery 359,Frank Jones,Data Science,Open
+C0360,Cloud Mastery 360,Cindy Moore,AI,Closed
+C0361,Cyber Security Mastery 361,Bobby Wolf,Cyber Security,Ongoing
+C0362,Cyber Security Mastery 362,Jimmy Lyons,Cyber Security,Open
+C0363,Data Science Mastery 363,Christopher Marshall,Cyber Security,Ongoing
+C0364,Cloud Mastery 364,Miss Paula Le,Programming,Ongoing
+C0365,Data Science Mastery 365,Jorge Harris,AI,Ongoing
+C0366,Data Science Mastery 366,Jacob Munoz,Programming,Open
+C0367,Cloud Mastery 367,Brian Estrada,Data Science,Closed
+C0368,Programming Mastery 368,Doris Henderson,Data Science,Open
+C0369,Programming Mastery 369,Laurie Everett,Cloud,Open
+C0370,Cloud Mastery 370,Pamela Robinson,AI,Ongoing
+C0371,Programming Mastery 371,Michael Baker,AI,Open
+C0372,Cyber Security Mastery 372,Walter Benton,Cloud,Ongoing
+C0373,Programming Mastery 373,James Hicks,AI,Closed
+C0374,Data Science Mastery 374,Mark Lewis,Data Science,Ongoing
+C0375,AI Mastery 375,Daniel Bauer,Cyber Security,Closed
+C0376,Data Science Mastery 376,William Huang PhD,AI,Open
+C0377,Data Science Mastery 377,Michael Campbell,AI,Open
+C0378,Cloud Mastery 378,Taylor Jones,Programming,Closed
+C0379,Cyber Security Mastery 379,Jacob Davenport,Cloud,Ongoing
+C0380,Programming Mastery 380,Tina Williams,Data Science,Open
+C0381,AI Mastery 381,Amanda Curry,AI,Closed
+C0382,AI Mastery 382,Jonathan Williams,AI,Ongoing
+C0383,Cloud Mastery 383,Steven Thompson,Cloud,Open
+C0384,Cloud Mastery 384,Cynthia Huang,AI,Closed
+C0385,AI Mastery 385,James Cole,Cyber Security,Open
+C0386,Cloud Mastery 386,Jeremy Dudley,Programming,Ongoing
+C0387,Cloud Mastery 387,Kaylee Henderson,Cyber Security,Ongoing
+C0388,Cloud Mastery 388,Brian White,Cyber Security,Ongoing
+C0389,Programming Mastery 389,Cheryl Curtis,AI,Ongoing
+C0390,Cloud Mastery 390,Mrs. Caitlin Gregory DDS,Programming,Open
+C0391,Cyber Security Mastery 391,Ashley Carrillo,AI,Open
+C0392,Data Science Mastery 392,Michael Campbell,Data Science,Closed
+C0393,AI Mastery 393,Crystal Edwards,AI,Open
+C0394,Cloud Mastery 394,Barbara Olson,Cloud,Ongoing
+C0395,Cloud Mastery 395,Amanda Brooks,Data Science,Ongoing
+C0396,AI Mastery 396,Mrs. Megan Martin MD,AI,Closed
+C0397,Cyber Security Mastery 397,Elizabeth Shea,Cloud,Ongoing
+C0398,Data Science Mastery 398,Austin White,Data Science,Ongoing
+C0399,Data Science Mastery 399,Katherine Williams,Cloud,Closed
+C0400,Cyber Security Mastery 400,John Bailey,Cloud,Ongoing
